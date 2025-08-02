@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<body>
+    <!--- Header -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <div class="square"></div>
+                    <div class="name">Raj Laxmi</div>
+                </div>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Full Stack Developer</p>
+                <h1>Hi, I'm <span>Raj Laxmi</span></h1>
+            </div>
+        </div>
+    </div>
+
+    <!--- About -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/photo.jpeg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I'm a passionate full-stack web developer with hands-on experience in the MERN stack (MongoDB,
+                        Express.js, React, Node.js) and strong programming fundamentals in Java and Data Structures &
+                        Algorithms (DSA). I enjoy building dynamic, responsive, and user-focused web applications that
+                        solve real-world problems. Whether it's front-end design or back-end development, I aim to write
+                        clean, efficient code and continuously learn and grow as a developer.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>MERN Stack Development</span><br>Proficient in building full-stack applications
+                                using MongoDB, Express.js, React, and Node.js.</li>
+                            <li><span>Java & DSA</span><br>Strong foundation in object-oriented programming, data
+                                structures, and algorithms using Java.</li>
+                            <li><span>MongoDB Proficiency</span><br>Skilled in NoSQL database design, schema modeling,
+                                and data handling using MongoDB.</li>
+                            <li><span>Express.js Expertise</span><br>Experienced in developing RESTful APIs with robust
+                                routing and middleware integration.</li>
+                            <li><span>React.js Development</span><br>Proficient in building interactive UIs with
+                                component-based architecture and React hooks.</li>
+                            <li><span>Node.js Knowledge</span><br>Solid understanding of backend development,
+                                server-side JavaScript, and asynchronous programming with Node.js.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Miniature Toy Shop - Web Development Intern</span><br>
+                                Developed a full-stack toy shop application using the MERN stack, implementing core
+                                functionalities like product browsing, filtering, and purchase workflows.</li>
+
+                            <li><span>User Interface Design</span><br>
+                                Designed intuitive and responsive user interfaces to enhance toy browsing and customer
+                                engagement.</li>
+
+                            <li><span>E-commerce Functionality</span><br>
+                                Integrated secure payment gateway and implemented cart and order management features for
+                                seamless transactions.</li>
+
+                            <li><span>Responsive Design</span><br>
+                                Ensured cross-device compatibility by applying responsive design principles and testing
+                                across screen sizes.</li>
+
+                            <li><span>SEO & Performance Optimization</span><br>
+                                Improved page performance and search engine visibility through optimized loading,
+                                metadata, and targeted keyword strategy.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>10th CBSE - DAV Public School, Bariatu, Ranchi</span><br>
+                                Scored excellent grades while building a strong academic foundation across all core
+                                subjects.</li>
+
+                            <li><span>12th CBSE - DAV Public School, Bariatu, Ranchi</span><br>
+                                Focused on Science stream with emphasis on Mathematics and Computer Science; developed
+                                analytical and logical reasoning skills.</li>
+
+                            <li><span>Birla Institute of Technology, Mesra</span><br>
+                                Pursuing B.E. in Computer Science and Engineering. Gaining strong technical skills with
+                                a focus on full-stack web development, data structures, and software engineering.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2> Custom Website Design</h2>
+                    <p>Tailored designs that reflect your brand and engage users.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Responsive Web Development</h2>
+                    <p>Websites that look great on all devices and screen sizes.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>E-commerce Solutions</h2>
+                    <p> Complete online store setups for seamless shopping experiences.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Work -->
+    <div id="projects">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work1.png">
+                    <div class="layer">
+                        <h3>Toy Shopping Website</h3>
+                        <p>Developed a user-friendly e-commerce platform for toy sales.</p>
+                        <a href="https://github.com/rajlaxmi12/pacific_toys"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2.png">
+                    <div class="layer">
+                        <h3>Hotel Booking System</h3>
+                        <p>Created an intuitive booking system for seamless hotel reservations.</p>
+                        <a href="https://github.com/rajlaxmi12/wanderlust"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work4.png">
+                    <div class="layer">
+                        <h3>Job Portal</h3>
+                        <p>Developed a job portal platform for job seekers and employers.</p>
+                        <a href="https://github.com/rajlaxmi12/Job_Portal"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/rajlaxmi12" class="btn">See more</a>
+        </div>
+    </div>
+
+    <!--  Portfolio -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-sharp fa-solid fa-paper-plane"></i>rajlaxmi.120306@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>0123456789</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.whatsapp.com/"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/Raj Laxmi_CV.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your name" required>
+                        <input type="email" name="Email" placeholder="Your email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg">
+
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; RajLaxmi. Made with <i class="fa-solid fa-heart"></i> by RajLaxmi</i></p>
+        </div>
+    </div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+    <script>
+        var sidemeu = document.getElementById("sidemenu");
+        function openmenu() {
+            sidemeu.style.right = "0";
+        }
+        function closemenu() {
+            sidemeu.style.right = "-200px";
+        }
+    </script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbz1zF77wVO-EpQyP5IgHnL0ssIcutbqbomaw0cszjsGcfU_gcp2jiKkrItJ8RURt1b2Ag/exec';
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg");
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+
+</body>
+
+</html>
